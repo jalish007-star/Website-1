@@ -1,19 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JFC</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- HEADER PART -->
-     <header>
-        <nav class="nabvar flex">
+    <header>
+        <nav class="nabvar flex between wrapper">
             <a href="#" class="logo">JFC</a>
 
-            <ul class="navlist flex">
+
+            <!-- DESKTOP MENU -->
+            <ul class="navlist flex gap-3">
                 <li>
                     <a href="#">Home</a>
                 </li>
@@ -30,7 +36,7 @@
                     <a href="#">Contacts</a>
                 </li>
             </ul>
-            <div class="desktop-action">
+            <div class="desktop-action flex gap-2">
                 <a href="#" class="cart-icon">
                     <i class="fa-solid fa-bag-shopping"></i>
                     <span class="cart-value">0</span>
@@ -38,6 +44,7 @@
 
                 <a href="#" class="btn">
                     Sing in
+                    &nbsp;
                     <i class="fa-solid fa-arrow-right-from-bracket"></i>
                 </a>
 
@@ -46,18 +53,82 @@
                 </a>
 
             </div>
+
+            <!-- MOBILE MENU -->
+
+            <ul class="mobile-menu">
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#">Menu</a>
+                </li>
+                <li>
+                    <a href="#">Services</a>
+                </li>
+                <li>
+                    <a href="#">About us</a>
+                </li>
+                <li>
+                    <a href="#">Contacts</a>
+                </li>
+                <li>
+                    <a href="#" class="btn">
+                        Sing in
+                        &nbsp;
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </a>
+                </li>
+            </ul>
+
+
         </nav>
 
-     </header>
+    </header>
 
-     <!-- SECTIONS PART -->
-      <main>
+    <!-- SECTIONS PART -->
+    <main>
+        <section>
+            <div class="hero-section flex wrapper">
+                <div class="content">
+                    <h1>
+                        Enjoy Your Delicious
+                        <span>Food</span>
+                    </h1>
+                    <p class="para">
+                        We will fill your tummy with delicious<br>
+                        food with fast delivery.
+                    </p>
+                    <div class="flex gap-2">
+                        <a href="#" class="btn">Order now</a>
 
-      </main>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google"></i>
+                        </a>
+                    </div>
+                </div>
 
-      <!-- FOOTER PART -->
-       <footer>
+                <div class="image-container">
+                    <img src="images/delivery-boy.png">
+                </div>
+            </div>
+        </section>
 
-       </footer>
+    </main>
+
+    <!-- FOOTER PART -->
+    <footer>
+
+    </footer>
 </body>
+
 </html>
